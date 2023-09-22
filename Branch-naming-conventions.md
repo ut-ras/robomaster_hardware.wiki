@@ -7,4 +7,7 @@ To contribute, create a `feature/*` branch, make your changes, and create a [pul
 ### `feature/*`
 `feature/*` represents any \*new\* stuff we're working on. So, if you're making something new, create a new branch starting with `feature/` and go to town.
 
+### `board/*`
+`board/*` is reserved for branches that are mainly working on a single board. Typically, feature branches are merged into this one, and these are, upon completion, merged into `main`.
+
 ### (more to come)
