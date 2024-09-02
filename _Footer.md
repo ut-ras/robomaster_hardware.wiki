@@ -1,1 +1,1 @@
-_Have any burning questions? Feel free to contact **yuqiaro** or **\_tempo\_** on Discord!_
+_Have any burning questions? Feel free to contact **cheebri** or **breezyjoe** on Discord!_
