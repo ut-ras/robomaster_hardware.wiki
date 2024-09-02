@@ -14,12 +14,12 @@ We know KiCad can be a bit of a pain at times, so we've made these [slides](http
 ## Our Projects
 Our team is in charge of designing 2 PCBs (could increase depending on the needs of our new sentry robot!). They are detailed below:
 
-1) **Chassis Board**
+1) **Chassis Board**:
    This board is used on all three robots. It is in charge of passing all necessary connections up through the slip ring, and passing power & CAN to all 
    devices on the chassis of the robot. It has two buck converters (5V & 3.3V) which allow us to get the different power levels we need for varying
    components.
 
-2) **Turret Board**
+2) **Turret Board**:
    This board is placed above the slip ring (in the turret) on the hero and standard robots (sentry is TBD!). It receives signals from the chassis board
    through the slip ring, and allows those signals to be passed to their necessary components, like the camera or flywheel motors.
 
