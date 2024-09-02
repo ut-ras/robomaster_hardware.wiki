@@ -11,4 +11,6 @@ We know KiCad can be a bit of a pain at times, so we've made these [slides](http
 
 **PLEASE USE A 50 MIL GRID WHEN WORKING ON THE PROJECTS**
 
+## Our Projects
+Our team is in charge of designing 2 PCBs (could increase depending on the needs of our new sentry robot!). 
 
