@@ -24,6 +24,6 @@ Our team is in charge of designing 2 PCBs (could increase depending on the needs
    through the slip ring, and allows those signals to be passed to their necessary components, like the camera or flywheel motors.
 
 Now, what is the slip ring?
-The slip ring is how we are able to pass wires up through the spinning turret without them getting twisted around each other. The wires are held in place while a motor rotates around them, preventing our connections from getting ripped out every 5 seconds. Since the slip ring colors are essentially arbitrary, it is veryy important to keep a document on what each wire represents, which can be found [here.](https://docs.google.com/spreadsheets/d/1xGrWXVASBxTamVNZqNEPU-KvxcFRXomz0dA5LFt9Fwg/edit?usp=sharing)
+The slip ring is how we are able to pass wires up through the spinning turret without them getting twisted around each other. The wires are held in place while a motor rotates around them, preventing our connections from getting ripped out every 5 seconds. Since the slip ring colors are essentially arbitrary, it is very important to keep a document on what each wire represents, which can be found [here.](https://docs.google.com/spreadsheets/d/1xGrWXVASBxTamVNZqNEPU-KvxcFRXomz0dA5LFt9Fwg/edit?usp=sharing)
 
 
