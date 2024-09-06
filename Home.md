@@ -11,6 +11,18 @@ We know KiCad can be a bit of a pain at times, so we've made these [slides](http
 
 **PLEASE USE A 50 MIL GRID WHEN WORKING ON THE PROJECTS**
 
+## Git Help
+Git is how our team is able to share projects on GitHub. A good Git cheat sheet can be found [here](https://education.github.com/git-cheat-sheet-education.pdf), but once we have broken into teams and gotten set up we will mainly be using the following commands:
+
+git pull
+-Updates your local directory with the most current files present in this repository.
+
+git commit
+-Selects files that you are going to push. *MUST* be done before pushing. Using -a tells Git you would like to commit your entire folder, and adding -m "[insert comment]" adds the description of your push. We ask that you label your pushes with a few words to describe your updates.
+
+git push
+-Sends a push request to the repository. Once approved, your files will now become the most recent version available on the repository.
+
 ## Our Projects
 Our team is in charge of designing 2 PCBs (could increase depending on the needs of our new sentry robot!). They are detailed below:
 
