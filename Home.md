@@ -1,15 +1,14 @@
 **Welcome to the UT RAS RoboMaster Hardware repository!**
 
 ## Getting Started
-1) Download [KiCad 8.0](https://www.kicad.org/download/) and [Git](www.git-scm.com) If you have an older version of KiCad installed, please also install KiCad 8.0 so we can all access the same features.
-2) Make an account on [Github](www.github.com) (it you don’t have one already)
-3) Message Bri or Morris (cheebri or breezyjoe on discord) your Github username, and accept the invite.
-4) Clone this repository in a folder of your choice by following these [directions.](https://docs.github.com/en/repositories/creating-and-managing-repositories/cloning-a-repository)
+1) Download [KiCad 8.0](https://www.kicad.org/download/). If you have an older version of KiCad installed, please also install KiCad 8.0 so we can all access the same features.
+2) Download [Git](https://git-scm.com/downloads). Keep in mind Git and Github are different things, Git is a version control software and Github, Gitlab, Bitbucket, etc. are all online hosts for Git repositories.
+3) Make an account on [Github](www.github.com) if you don't already have one.
+4) Message Bri or Morris (cheebri or breezyjoe on discord) your Github username, and we will send you an invite to the RoboMaster Electrical team, accept it once you get it.
+5) Clone this repository in a directory you wish to keep KiCAD projects. Bri and I work using Git Bash, which is a terminal provided with Git's Windows install, but you may use any terminal/shell. On Windows I recommend keeping it in `C:\Users\your-username\Documents\KiCad\8.0\projects`, but you can choose where. [Github's guide to cloning.](https://docs.github.com/en/repositories/creating-and-managing-repositories/cloning-a-repository)
 
 ## Working with KiCad
 We know KiCad can be a bit of a pain at times, so we've made these [slides](https://docs.google.com/presentation/d/1-Ia8v5md-MzGnrWI_42ITpRAjh6hs1jIOr2Is40xTJk/edit?usp=sharing) to help you when you're stuck. If you need information on more advanced information, you can access the KiCad [Documentation](https://docs.kicad.org/) or [Forum](https://forum.kicad.info/).
-
-**PLEASE USE A 50 MIL GRID WHEN WORKING ON THE PROJECTS**
 
 ## Git Help
 Git is how our team is able to share projects on GitHub. A good Git cheat sheet can be found [here](https://education.github.com/git-cheat-sheet-education.pdf), but once we have broken into teams and gotten set up we will mainly be using the following commands:
