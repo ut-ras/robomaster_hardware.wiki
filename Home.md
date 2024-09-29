@@ -38,6 +38,6 @@ This board contains an array of supercapacitors, which will store energy and rel
 These boards will electrically be simple, with only connections from normal connectors/slipring to pogo pin connectors or metal contacts that they interface with. These boards will allow the turrets to be mechanically very easy to detach, avoiding having to manually disconnect every connector before mechanically detaching the turret.
 
 (7) Slip Ring:
-The slip ring is how we are able to pass wires up through the spinning turret without them getting twisted around each other. Electrical connections are made internally while allowing for complete revolutions of the slip ring, preventing wires from twisting and connections being torn. Since the slip ring colors are essentially arbitrary, it is very important to keep a document on what each wire represents, which can be found [here.](https://docs.google.com/spreadsheets/d/1xGrWXVASBxTamVNZqNEPU-KvxcFRXomz0dA5LFt9Fwg/edit?usp=sharing)
+The slip ring is how we are able to pass wires up through the spinning turret without them getting twisted around each other and being torn. Electrical connections are made internally while allowing for complete revolutions of the slip ring. Since the slip ring colors are essentially arbitrary, it is very important to keep a document on what each wire represents, which can be found [here.](https://docs.google.com/spreadsheets/d/1xGrWXVASBxTamVNZqNEPU-KvxcFRXomz0dA5LFt9Fwg/edit?usp=sharing)
 
 
