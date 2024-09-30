@@ -12,7 +12,7 @@
 
 ### 4. Copy over files from other directory.
 
-Using a `*`, kown as a "wildcard" allows you to use a command on multiple files. Ex: `*.txt` to act on all txt files in the working directory, or `projName.kicad_*` for all kicad-type files.
+Using a `*`, known as a "wildcard", allows you to use a command on multiple files. Ex: `*.txt` to act on all txt files in the working directory, or `projName.kicad_*` for all kicad-type files.
 
 ![step4](https://github.com/user-attachments/assets/f2cbeb3e-e687-4e72-87e7-85f047dd7c60)
 
