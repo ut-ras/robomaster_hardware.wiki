@@ -10,17 +10,10 @@
 ## Working with KiCad
 We know KiCad can be a bit of a pain at times, so we've made these [slides](https://docs.google.com/presentation/d/1-Ia8v5md-MzGnrWI_42ITpRAjh6hs1jIOr2Is40xTJk/edit?usp=sharing) to help you when you're stuck. If you need information on more advanced information, you can access the KiCad [Documentation](https://docs.kicad.org/) or [Forum](https://forum.kicad.info/).
 
-## Git Help
-Git is how our team is able to share projects on GitHub. A good Git cheat sheet can be found [here](https://education.github.com/git-cheat-sheet-education.pdf), but once we have broken into teams and gotten set up we will mainly be using the following commands:
+## Using Bash terminal & Git
+Git is version control software, and allows us to share our projects and work on them in teams. While it's intended for software development, it fits PCB development well, and we will only using a command-line interface, Git Bash on Windows or Terminal on Mac. You're free to use other command-lines, but I can only help if it uses BASH.
 
-git pull
--Updates your local directory with the most current files present in this repository.
-
-git commit
--Selects files that you are going to push. *MUST* be done before pushing. Using -a tells Git you would like to commit your entire folder, and adding -m "[insert comment]" adds the description of your push. We ask that you label your pushes with a few words to describe your updates.
-
-git push
--Sends a push request to the repository. Once approved, your files will now become the most recent version available on the repository.
+Please Check
 
 ## Our Projects
 Our team is in charge of designing 6 PCBs. They are detailed below:
