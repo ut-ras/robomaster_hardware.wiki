@@ -1,1 +1,1 @@
-## After you've looked at basic Bash usage, these are the commands we use with git.
+### After you've looked at basic Bash usage, these are the commands we use with git.
