@@ -12,7 +12,8 @@ Open your command-line. If on Windows, we expect you to use Git Bash since it's 
 - Adding a `--help` after a command like `rm --help` will give you a quick manual on how to use it.
 
 - You can open a directory from your file explorer using the "Open GIT Bash here" option after right-clicking!
-> Notice that the yellow text states that you're in the desired directory
+> Notice that the yellow text **is** the directory you opened with GIT Bash
+
 ![openWithGitBash](https://github.com/user-attachments/assets/f3cad28a-2b76-43a4-9601-18eba59a2193)
 
 # What am I seeing?
