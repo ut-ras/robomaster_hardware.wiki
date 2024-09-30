@@ -1,7 +1,7 @@
 ### After you've looked at basic Bash usage, these are the commands we use with git.
 
-- `git clone`: Copies a remote repository to your local machine.
 - `git status`: Displays the current state of your working directory and staging area.
+- `git clone`: Copies a remote repository to your local machine.
 - `git add`: Stages changes to be committed.
 - `git rm`: Removes files from tracking.
 - `git commit`: Saves staged changes to the local repository.
