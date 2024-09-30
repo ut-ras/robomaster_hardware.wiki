@@ -1,4 +1,4 @@
-### This is a quick tutorial on using a command line w/ BASH for our projects!
+### This is a quick tutorial on using a command line with BASH for our projects!
 
 # Starting
 
