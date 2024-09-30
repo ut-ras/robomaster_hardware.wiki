@@ -1,4 +1,4 @@
-**Welcome to the UT RAS RoboMaster Hardware repository!**
+# **Welcome to the UT RoboMaster Electrical repository!**
 
 ## Getting Started
 1) Download [KiCad 8.0](https://www.kicad.org/download/). If you have an older version of KiCad installed, please also install KiCad 8.0 so we can all access the same features.
