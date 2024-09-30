@@ -12,7 +12,7 @@ Open your command-line. If on Windows, we expect you to use Git Bash since it's 
 - Adding a `--help` after a command like `rm --help` will give you a quick manual on how to use it.
 
 - You can open a directory from your file explorer using the "Open GIT Bash here" option after right-clicking!
-
+> Notice that the yellow text states that you're in the desired directory
 ![openWithGitBash](https://github.com/user-attachments/assets/f3cad28a-2b76-43a4-9601-18eba59a2193)
 
 # What am I seeing?
@@ -20,7 +20,7 @@ Open your command-line. If on Windows, we expect you to use Git Bash since it's 
 
 The green text is your device and username.
 
-The yellow `~` is your **current working directory** the "~" specifically being shorthand for the "home" directory, which will typically be the root directory (highest-level folder, usually a hard drive). This will change to a full filepath as you move around.
+The yellow `~` is your **current working directory**, the "~" specifically being shorthand for the "home" directory, which will typically be the root directory (highest-level folder, usually a hard drive). This will change to a full filepath as you move around.
 
 The `$` is the line you can type a command or option on. If it isn't there, your computer is probably busy with a previous command.
 
