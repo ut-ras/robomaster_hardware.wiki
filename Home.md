@@ -13,7 +13,7 @@ We know KiCad can be a bit of a pain at times, so we've made these [slides](http
 ## Using Bash terminal & Git
 Git is version control software, and allows us to share our projects and work on them in teams. While it's intended for software development, it fits PCB development well, and we will only using a command-line interface, Git Bash on Windows or Terminal on Mac. You're free to use other command-lines, but I can only help if it uses BASH.
 
-Please Check
+Please check the Wiki pages for help with [Bash](https://github.com/ut-ras/robomaster_hardware/wiki/Bash-(Terminal)-Crash-Course) and [Git](https://github.com/ut-ras/robomaster_hardware/wiki/Git-Commands)!
 
 ## Our Projects
 Our team is in charge of designing 6 PCBs. They are detailed below:
