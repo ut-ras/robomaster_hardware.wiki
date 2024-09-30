@@ -1,4 +1,4 @@
-### This is a quick tutorial on using a command line alongside git for our projects!
+### This is a quick tutorial on using a command line w/ BASH for our projects!
 
 # Starting
 
