@@ -1,5 +1,3 @@
-### After you've looked at basic Bash usage, these are the commands we use with git.
-
 # Common git commands
 
 - `git status`: Displays the current state of your working directory and staging area.
