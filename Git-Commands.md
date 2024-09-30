@@ -7,3 +7,5 @@
 - `git commit`: Saves staged changes to the local repository.
 - `git push`: Uploads local commits to a remote repository.
 - `git pull`: Fetches and merges changes from a remote repository into your local branch.
+
+This [guide](https://rogerdudler.github.io/git-guide/) is a short and good idea of how Git works. Please look through it!
