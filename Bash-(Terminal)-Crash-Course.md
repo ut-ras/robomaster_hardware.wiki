@@ -11,6 +11,10 @@ Open your command-line. If on Windows, we expect you to use Git Bash since it's 
 
 - Adding a `--help` after a command like `rm --help` will give you a quick manual on how to use it.
 
+- You can open a directory from your file explorer using the "Open GIT Bash here" option after right-clicking!
+
+![openWithGitBash](https://github.com/user-attachments/assets/f3cad28a-2b76-43a4-9601-18eba59a2193)
+
 # What am I seeing?
 ![image](https://github.com/user-attachments/assets/51c4f313-b940-4d5a-90c3-cbd1a83577fa)
 
@@ -69,7 +73,7 @@ Works the same as `mv`, except copies the file/directory.
 
 ## `rm <fileName>` Remove a file
 
-**This is a very dangerous command** as this instantly deletes the file. There is no recycle bin, so make sure you are deleting exactly what you want!
+**This is a VERY dangerous command** as it instantly deletes the file with no recovery. There is no recycle bin, so make sure you are deleting exactly what you want!
 > Delete a directory and *everything in it* with `rm -r <path/dir>`. Using `rm -rf` with the extra f will force remove everything.
 
 ![rm](https://github.com/user-attachments/assets/c6896d87-3534-4357-a596-3e04bfcc9bb5)
