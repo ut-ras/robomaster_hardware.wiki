@@ -26,4 +26,4 @@ Say we had a global label `+24V_Shooter` and tacked it onto its PMM (Power Manag
 
 In reality, we wire from the PMM to an input on the Chassis PCB, which outputs it through the slipring and to an input on the Turret PCB, which will then output it to the motor controllers.
 
-Each of these connections of an input port to output port **has to be defined within the PCB sub-sheets**. If we don't, those connections won't exist on the PCB, and they'd be unable to route power (or signals if I used another example) around the robot.
+Each of these connections of an input port to output port **has to be defined within the PCB sub-sheets**. If we don't, those connections won't exist on the PCB.
