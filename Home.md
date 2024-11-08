@@ -21,6 +21,7 @@ The slip ring is how we are able to pass wires up through the spinning turret wi
 3) Make an account on [Github](www.github.com) if you don't already have one.
 4) Message Bri or Morris (cheebri or breezyjoe on discord) your Github username, and we will send you an invite to the RoboMaster Electrical team, accept it once you get it.
 5) Clone this repository in a directory you wish to keep the team's KiCAD projects. On Windows I recommend keeping it in `C:\Users\your-username\Documents\KiCad\8.0\projects`, or wherever your KiCAD projects are kept. You will need to use a command-line interface to use git as we don't use the GUI; Bri and I work using Git Bash which is provided with Git's Windows install, but you may use any terminal/shell. If it isn't Bash based, we can't help you as easily. You can follow the first 7 steps [here.](https://docs.github.com/en/repositories/creating-and-managing-repositories/cloning-a-repository)
+6) Complete our [Onboarding](https://docs.google.com/document/d/1NGrqgg6zZVWDVN-f_G8iTVfKgs268UxOioQRpw7thUY/edit?usp=drive_link) project! Please push it into the onboarding branch when done :)
 
 ## Using Bash & Git
 Git is version control software, and allows us to share our projects and work on them in teams. While it's intended for software development, it fits PCB development well, and we will only using a command-line interface, Git Bash on Windows or the Terminal on Mac. 
