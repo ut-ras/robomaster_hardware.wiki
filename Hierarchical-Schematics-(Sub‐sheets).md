@@ -9,7 +9,7 @@ A label just states a connection without drawing out a wire.
 There are three types of labels:
 - Local: These labels only exist "locally", meaning within the sheet they're in. If local labels with the same name exist in different sheets, they'll be treated as entirely separate labels on their respective sheets.
 
-> Notice that `LocalLabel` is independent of each sheet. If you code, they're similar to global variables.
+> Notice that `LocalLabel` is independent of each sheet. They're similar to local variables in code.
 
 - Global: These labels exist through every level of sheet, from the highest to lowest level. **We will NOT use these** as they prevent our master schematic from being helpful.
 
